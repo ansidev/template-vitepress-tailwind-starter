@@ -1,0 +1,23 @@
+
+@import 'tailwindcss';
+@variant dark (&:where(.dark, .dark *));
+
+html {
+  font-family: Arial, Helvetica;
+}
+
+:root {
+  --vp-c-brand-1: var(--color-primary);
+}
+
+.vp-doc a {
+  @apply no-underline;
+}
+
+.card h2 {
+  @apply border-none mt-0 mb-4 pt-0;
+}
+
+button {
+  @apply py-2 px-4;
+}
